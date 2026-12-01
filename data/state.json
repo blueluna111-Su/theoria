@@ -11,10 +11,10 @@
   "review_cards_per_day": 1,
   "current": {
     "active": [
-      "entropy"
+      "logic-of-collective-action"
     ],
-    "day": 3,
-    "cycle_started": "2026-11-28"
+    "day": 1,
+    "cycle_started": "2026-12-01"
   },
   "completed": [
     {
@@ -1175,13 +1175,13 @@
     {
       "id": "streetlight-effect",
       "completed_date": "2026-10-12",
-      "last_seen": "2026-10-12",
+      "last_seen": "2026-12-01",
       "review_due": [
         "2026-10-19",
         "2026-11-02",
         "2026-12-11"
       ],
-      "reviews_done": 0
+      "reviews_done": 1
     },
     {
       "id": "locus-of-control",
@@ -1545,6 +1545,17 @@
         "2027-01-27"
       ],
       "reviews_done": 0
+    },
+    {
+      "id": "entropy",
+      "completed_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "review_due": [
+        "2026-12-08",
+        "2026-12-22",
+        "2027-01-30"
+      ],
+      "reviews_done": 0
     }
   ],
   "used_ids": [
@@ -1687,20 +1698,21 @@
     "desirable-difficulties",
     "psychological-safety",
     "fitts-law",
-    "entropy"
+    "entropy",
+    "logic-of-collective-action"
   ],
-  "last_run_date": "2026-11-30",
+  "last_run_date": "2026-12-01",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "cards": [
       {
-        "id": "self-fulfilling-prophecy",
-        "completed_date": "2026-08-20",
-        "nth": 3,
-        "distance_days": 71
+        "id": "streetlight-effect",
+        "completed_date": "2026-10-12",
+        "nth": 1,
+        "distance_days": 50
       }
     ]
   }
