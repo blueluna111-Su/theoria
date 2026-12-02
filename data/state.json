@@ -13,7 +13,7 @@
     "active": [
       "logic-of-collective-action"
     ],
-    "day": 1,
+    "day": 2,
     "cycle_started": "2026-12-01"
   },
   "completed": [
@@ -1186,13 +1186,13 @@
     {
       "id": "locus-of-control",
       "completed_date": "2026-10-12",
-      "last_seen": "2026-10-12",
+      "last_seen": "2026-12-03",
       "review_due": [
         "2026-10-19",
         "2026-11-02",
         "2026-12-11"
       ],
-      "reviews_done": 0
+      "reviews_done": 1
     },
     {
       "id": "theory-of-mind-tom",
@@ -1701,18 +1701,18 @@
     "entropy",
     "logic-of-collective-action"
   ],
-  "last_run_date": "2026-12-01",
+  "last_run_date": "2026-12-03",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "cards": [
       {
-        "id": "streetlight-effect",
+        "id": "locus-of-control",
         "completed_date": "2026-10-12",
         "nth": 1,
-        "distance_days": 50
+        "distance_days": 52
       }
     ]
   }
