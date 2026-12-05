@@ -11,10 +11,10 @@
   "review_cards_per_day": 1,
   "current": {
     "active": [
-      "logic-of-collective-action"
+      "law-of-small-numbers"
     ],
-    "day": 3,
-    "cycle_started": "2026-12-01"
+    "day": 1,
+    "cycle_started": "2026-12-05"
   },
   "completed": [
     {
@@ -1043,13 +1043,13 @@
     {
       "id": "moral-foundations-theory",
       "completed_date": "2026-09-30",
-      "last_seen": "2026-11-01",
+      "last_seen": "2026-12-05",
       "review_due": [
         "2026-10-07",
         "2026-10-21",
         "2026-11-29"
       ],
-      "reviews_done": 1
+      "reviews_done": 2
     },
     {
       "id": "stress-diathesis-model",
@@ -1556,6 +1556,17 @@
         "2027-01-30"
       ],
       "reviews_done": 0
+    },
+    {
+      "id": "logic-of-collective-action",
+      "completed_date": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "review_due": [
+        "2026-12-12",
+        "2026-12-26",
+        "2027-02-03"
+      ],
+      "reviews_done": 0
     }
   ],
   "used_ids": [
@@ -1699,20 +1710,21 @@
     "psychological-safety",
     "fitts-law",
     "entropy",
-    "logic-of-collective-action"
+    "logic-of-collective-action",
+    "law-of-small-numbers"
   ],
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-05",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "cards": [
       {
-        "id": "theory-of-mind-tom",
-        "completed_date": "2026-10-12",
-        "nth": 1,
-        "distance_days": 53
+        "id": "moral-foundations-theory",
+        "completed_date": "2026-09-30",
+        "nth": 2,
+        "distance_days": 34
       }
     ]
   }
