@@ -22,13 +22,13 @@
 <main class="wrap">
 
   <section class="hero">
-    <div class="date">2026 年 12 月 5 日 · 週六</div>
+    <div class="date">2026 年 12 月 6 日 · 週日</div>
     <div class="lead">每天一個可應用的學術理論，同一個講三天、由淺入深；外加回想卡、一則跨界實用知識、一個新鮮發現。</div>
     <div class="cycle">
       <span>本輪進度</span>
       <span class="cycle-dots">
-<span class="dot filled current"></span><span class="dot"></span><span class="dot"></span>      </span>
-      <span>第 1 天 / 3 · 今天是完整入門</span>
+<span class="dot filled"></span><span class="dot filled current"></span><span class="dot"></span>      </span>
+      <span>第 2 天 / 3 · 今天進到「進階與爭論」</span>
     </div>
   </section>
 
@@ -45,61 +45,79 @@
     </div>
 
     <div class="tabs">
-      <button class="tab-btn active" data-tab="d1"><span class="tab-day">第 1 天</span><span class="tab-sub"> · 入門全貌</span></button>
-      <button class="tab-btn locked" disabled title="第 2 天 · 明天解鎖"><span class="tab-day">🔒 第 2 天</span><span class="tab-sub"> · 明天解鎖</span></button>
-      <button class="tab-btn locked" disabled title="第 3 天 · 後天解鎖"><span class="tab-day">🔒 第 3 天</span><span class="tab-sub"> · 後天解鎖</span></button>
+      <button class="tab-btn" data-tab="d1"><span class="tab-day">第 1 天</span><span class="tab-sub"> · 入門全貌</span></button>
+      <button class="tab-btn active" data-tab="d2"><span class="tab-day">第 2 天</span><span class="tab-sub"> · 進階與爭論</span></button>
+      <button class="tab-btn locked" disabled title="第 3 天 · 明天解鎖"><span class="tab-day">🔒 第 3 天</span><span class="tab-sub"> · 明天解鎖</span></button>
     </div>
 
-    <div class="tab-panel active" data-panel="d1">
+    <div class="tab-panel" data-panel="d1">
       <div class="prose"><p><strong>小數法則指人們誤以為小樣本能完美代表母體特徵，把隨機波動當成必然規律。</strong>在統計學中，大數法則告訴我們樣本數越大、結果越接近真實機率；但在心理學上，人們卻反其道而行，過度相信幾次觀察就能看出趨勢。這種認知偏誤源於我們的大腦偏好簡化資訊，忽略了樣本越小、隨機誤差越巨大的數學事實。</p><div class="eg"><span class="eg-label">例</span>假設某醫院每天約有 45 個新生兒（大醫院），另一天約有 15 個新生兒（小醫院）。如果紀錄男嬰比例超過 60% 的日子，小醫院出現的頻率會是大醫院的三倍以上，因為小樣本極易受到少數幾個隨機男嬰的影響而劇烈波動。</div><div class="eg"><span class="eg-label">例</span>投資人在看某檔新基金時，只看了它過去三個月的亮眼績效就認為經理人神機妙算，完全忽略三個月只是極小樣本，極易受到短期市場隨機波動影響。</div><p><strong>當我們用極少次的經驗去推論整體時，往往會掉入隨機性所設下的陷阱。</strong>大腦在演化上習慣從局部尋找 패턴（模式），以求快速生存。面對幾次連續發生的事件，我們很難接受這只是機率的偶然，而會急著為它編造因果故事。這讓我們把隨機造成的雜訊，誤認為是具有預測力的訊號。</p><div class="eg"><span class="eg-label">例</span>假設某個週末你連續兩次光顧一家新開的餐廳，兩次都遇到上菜速度極慢且服務態度差的狀況，你便斷定這家店「服務爛透了再也不來」。但這可能只是該店剛好在那兩個時段遭遇新進員工手忙腳亂的隨機狀況。</div><div class="eg"><span class="eg-label">例</span>假設投擲一枚公正硬幣（正反面機率各半），連續投出 3 次正面。若用假想數字來看，總共 8 種可能排列中，連續 3 次正面的機率高達 12.5%（1/8），這在幾次嘗試中非常容易發生，但人們卻常覺得「這硬幣有鬼」或「接下來一定出反面」。</div><p><strong>日常生活中充斥著小樣本推論，從職場評量到網購評論都深受其害。</strong>因為取得大量數據需要時間與成本，大腦總是傾向拿手邊現有的微量樣本直接做決定。這種捷徑在遠古狩獵時很有用（吃兩次果子拉肚子就別吃），但在數據龐大的現代社會，就會變成系統性的判斷失誤。</p><div class="eg"><span class="eg-label">例</span>你在網路上買吹風機，看到某款產品只有 5 則評價，但平均分數高達 5 顆星，你便毫不猶豫下單。假設這 5 人中有 4 人是親友或剛好拿到機王以外的完美品，這極小的樣本完全無法代表該產品的真實良率（假設真實良率為 85%，小樣本高分機率極高）。</div><div class="eg"><span class="eg-label">例</span>主管在季末考核時，只想起某位員工在過去兩週內開會表現亮眼，便給予極高評價，忽略了該員工在前面十週內表現平平的長效數據。</div><p><strong>克服小數法則的第一步，是學會在下結論前先問：「樣本數到底有多少？」</strong>要對抗這種本能，我們必須建立「看見母體與變異」的意識。當聽到驚人的成功故事或糟糕的失敗案例時，先去檢視它的樣本基數，理解基數越小、極端結果就越容易出現，才能避免隨之起舞。</p><div class="eg"><span class="eg-label">例</span>某生技公司宣稱其研發的新藥在臨床試驗的「前 10 位受試者中全部百分之百痊癒」。若以假設數字來看，若該藥物真實有效率僅 50%，在僅抽樣 10 人的極小樣本下，剛好全部痊癒的機率約為 0.09%（0.5 的 10 次方），雖然機率低但並非不可能；若不看後續擴大到 1000 人的試驗，就會誤判成神藥。</div><div class="eg"><span class="eg-label">例</span>當你聽到某個偏鄉小學連續三年考出全縣第一名的升學率，先不要急著去取經，因為該校每年畢業生只有 15 人，只要剛好有兩位資優生入學，平均成績就會暴衝，這屬於小樣本帶來的巨大變異。</div></div>
       <div class="mnemonic">🔑 一句話記憶點：<b>樣本少，波動大；莫把偶然當神話。</b></div>
     </div>
 
+    <div class="tab-panel active" data-panel="d2">
+      <div class="day-badge">第 2 天 · 進階與爭論</div>
+      <div class="prose"><p><strong>深入機率機制：樣本變異數與樣本大小成反比，小樣本天然就帶有極大的標準誤。</strong>從統計學原理來看，樣本平均數的標準誤（Standard Error）等於母體標準差除以樣本數的平方根。當分母的樣本數（N）很小時，平方根的放大效果會讓標準誤變得非常巨大。這意味著小樣本的數值會像雲霄飛車一樣上下劇烈擺盪，任何一次抽樣都可能遠離真實平均值。</p><ul><li>標準誤公式的直觀意義：樣本數增為 4 倍，波動（標準誤）才會減半。 <span class="eg" style="display:inline;border:none;padding:0;margin:0"><span class="eg-label">例</span>想把民調誤差從 ±10% 降到 ±5%，樣本數不能只加倍，必須從 100 份暴增到 400 份。</span></li></ul><div class="eg"><span class="eg-label">例</span>假設某工廠生產零件，瑕疵率真實值為 5%。若你隨機抽驗 4 個零件（小樣本），其平方根為 2，標準誤相對較大，抽到 0 個瑕疵或 2 個瑕疵（50% 瑕疵率）的機率都不低；但若你抽驗 400 個零件，平方根為 20，標準誤縮小 10 倍，抽到超過 10% 瑕疵率的機率就會變得微乎其微。</div><p><strong>直覺心算捷徑：運用「平方根比例法」在現場快速估計樣本是否足夠。</strong>在開會或閱讀報告時，你不需要帶計算機，只需記住一個心算原則：樣本數的可靠度與其開平方根成正比。當你想評估某個百分比數據是否穩固時，心裡快速把樣本數開根號，就能大略抓出合理的變動範圍（例如 95% 信賴區間約為 1 除以樣本數平方根的兩倍）。</p><div class="eg"><span class="eg-label">例</span>假設某家小店做問卷，只有 25 位顧客填寫，其中 80% 說「非常滿意」。你想知道真實滿意度大概在哪裡？心算 25 的平方根是 5，倒數是 0.2（20%），乘以 2 約為 ±40% 的誤差範圍。這意味著真實滿意度可能落在 40% 到 100% 之間，這個數據幾乎沒有參考價值。</div><p><strong>效應家族與心理機聯鎖：小數法則常與「代表性捷徑」與「可得性捷徑」串聯發作。</strong>小數法則並非孤立存在，它是 Kahneman 與 Tversky 提出的捷徑家族核心成員。當我們看到小樣本的極端特徵時，「代表性捷徑」讓我們認為局部必會複製整體的特質；而「可得性捷徑」則讓我們輕易想起那些鮮明、極端的少數案例，進一步強化了我們對小樣本的錯誤信仰。</p><ul><li>錨定效應的助攻：小樣本給的第一個極端數值，會成為後續判斷的強烈錨點。 <span class="eg" style="display:inline;border:none;padding:0;margin:0"><span class="eg-label">例</span>去夜市玩射飛鏢，前兩發剛好都中紅心（極小樣本），老闆隨即給出「你超有天分，買十局送一局」的錨點，讓消費者誤判自己的實力。</span></li></ul><div class="eg"><span class="eg-label">例</span>某人抽了一張塔羅牌預言他今年會發財（小樣本事件），因為這件事非常鮮明（可得性），加上他覺得這符合他「天生不凡」的自我形象（代表性），他便深信不疑，完全忽略這只是隨機抽樣的結果。</div><p><strong>學界爭議與反例：心理學家對於「人類是否真的完全無法理解統計」存在長期辯論。</strong>雖然「小數法則」已被教科書奉為經典，但行為經濟學與心理學界近年也有反思與修正。部分學者指出，人類在日常生活中其實具備某種「直覺統計學」，在面對動態、重複接觸的環境時，人們會透過不斷修正經驗來逼近真實機率，並非完全陷入迷思。此外，實驗室設計的抽象情境往往脫離生活脈絡，導致受試者表現出似乎不懂統計的樣子，若將情境轉化為熟悉的頻率格式，人類的判斷準確率會大幅提升。</p><div class="eg"><span class="eg-label">例</span>一項關於棒球打擊率的經典研究顯示，長期在職業球場打滾的球員與教練，對於「連續幾打席沒安打」的隨機波動有很高的容忍度與正確直覺，他們不會像局外人一樣看了三場打不好就要求開除球員，這顯示真實經驗能部分免疫小數法則。</div></div>
+        <div class="drills">
+    <span class="ct">✏️ 動手練習：先自己想，再看解答</span>
+    <div class="drill">
+      <div class="drill-q"><b>Q1.</b> 某醫院記錄新生兒性別，A大醫院每天誕生 100 名嬰兒，B小醫院每天誕生 10 名嬰兒。請問哪一家醫院更容易出現「某天男嬰比例高於 70%」的情況？機率與直覺為何？</div>
+<details class="drill-hint"><summary>提示</summary><div>回想樣本大小與標準誤的反比關係。</div></details>      <details class="drill-a"><summary>想好了，看解答</summary><div>完整解答：B小醫院更容易出現。因為 B 的樣本數（10）遠小於 A（100），根據統計波動原理，樣本越小，極端比例（&gt;70% 即 10人中超過 7 人是男嬰）的出現機率遠高於大樣本。這啟示我們：不要對小樣本的極端表現大驚小怪。</div></details>
+    </div>
+    <div class="drill">
+      <div class="drill-q"><b>Q2.</b> 小明在路上隨機訪問了 4 位路人，其中 3 位表示喜歡某家新口味珍奶，於是小明自信滿滿地向朋友宣稱「這家珍奶獲得 75% 的大眾支持度」。請用直覺心算法估計這個 75% 的真實誤差範圍有多大？</div>
+<details class="drill-hint"><summary>提示</summary><div>將樣本數 4 開根號，計算 1/sqrt(N) 的比例。</div></details>      <details class="drill-a"><summary>想好了，看解答</summary><div>完整解答：樣本數 N=4，開根號為 2。粗略估計的誤差範圍約為 1/2 = ±50%。這代表真實支持度可能在 25% 到 100% 之間擺盪，根本毫無參考價值。這題啟示我們：未滿 30 人的調查數據，基本不能對外宣稱具有代表性。</div></details>
+    </div>
+  </div>
+
+      <p class="peek">↑ 第 1 天是完整入門。第 3 天進「實戰與內化」收成日：把它變成拿得出手的工具。</p>
+      <div class="mnemonic">🔑 進階記憶點：<b>平方根來定江山，小樣本裡全是幻。</b></div>
+    </div>
 
   </article>
 
 
   <div class="section-eyebrow">今日回想卡 · 複習更早學過的</div>
   <div class="review-card">
-    <div class="review-top"><span class="tag tag--humanities">人文</span><span>複習 · 距上次 34 天</span></div>
-    <div class="review-q"><span class="name">道德基礎理論</span>　道德基礎理論（Moral Foundations Theory）提出了哪些普世的道德基礎？這些基礎如何幫助我們理解人際與社會衝突？</div>
+    <div class="review-top"><span class="tag tag--health">健康</span><span>複習 · 距上次 34 天</span></div>
+    <div class="review-q"><span class="name">壓力-素質模型</span>　壓力-素質模型的核心概念是什麼？它如何幫助我們理解心理健康問題？</div>
     <div class="review-due">📅 排程：完成於 9/30，第 2 次複習到期</div>
     <button class="reveal-btn">顯示答案</button>
     <div class="review-a">
-      <div class="prose"><p>道德基礎理論指出人類的道德判斷建立在六個普世基礎上：關懷/傷害、公平/欺騙、忠誠/背叛、權威/顛覆、聖潔/墮落，以及自由/壓迫。這些基礎就像道德的「味蕾」，不同人或群體對它們的重視程度不同，進而形成多元的道德觀。理解這些基礎能幫助我們洞察不同群體間的價值觀差異，尤其在政治和文化衝突中，往往不是誰對誰錯，而是雙方從不同的道德基礎出發來看待問題。</p><div class="eg"><span class="eg-label">例</span>政治辯論中，一方強調「關懷弱勢」和「社會公平」，另一方則可能強調「國家忠誠」和「維護傳統權威」，雙方都認為自己是道德的，但他們的道德判斷根植於不同的基礎，導致難以對話。</div></div>
-      <div class="mnemonic">🔑 <b>六味道德，理解分歧。</b></div>
+      <div class="prose"><p>壓力-素質模型指出，心理疾病的發生是個體的「素質」（先天傾向或脆弱性）與「壓力」（後天負擔或挑戰）交互作用的結果。它幫助我們理解，發病並非單一因素造成，而是當壓力累積到一定程度，突破了個體的素質閾值時才會顯現，強調了預防和早期介入的重要性。</p><div class="eg"><span class="eg-label">例</span>一個天生對社交情境敏感且容易焦慮的人（素質），在面對一場重要的公開演講（壓力）時，就比一般人更容易出現嚴重的焦慮症狀，這說明了素質與壓力如何共同作用導致問題。</div></div>
+      <div class="mnemonic">🔑 <b>素質壓力交互作用，閾值突破致發病。</b></div>
     </div>
   </div>
 
   <div class="section-eyebrow">今日一識 · 跨界實用知識</div>
     <article class="know-card">
-    <div class="know-top"><span class="know-cat">溝通與語言</span></div>
-    <h3 class="know-title">開會意見不同怎麼辦？學會「是的，而且」取代「但是」</h3>
-<p class="know-hook">為什麼每次開會時，只要你一說「可是……」，原本好好的討論就會瞬間變成火藥味十足的辯論賽？</p>    <div class="prose">
-<p>在溝通心理學中，「但是」（But）這個詞像是一個潛意識的否定按鈕，會自動讓聽者的防衛心升高，覺得自己的想法被全盤否定，接下來只會想著如何反擊。相對地，「是的，而且」（Yes, and）這個即興喜劇常用的技巧，能先承認對方的觀點，再將對話引導至你想補充的方向。</p><p>這種說法不代表你必須完全同意對方的意見，而是先建立「我們在同一陣線」的心理安全感，接著再疊加你的新想法或不同視角，讓討論從「對立的選擇題」變成「共創的加法題」。</p><div class="eg"><span class="eg-label">例</span>同事說：「我們這次行銷活動應該全部預算都砸在短影音上。」你可以回答：「是的，短影音的觸及率很高，而且我們可以搭配一兩篇深度的文字專題，捕捉不同受眾。」</div><div class="eg"><span class="eg-label">例</span>主管說：「這個專案時程可能要再壓縮兩週。」你可以說：「是的，早點上線能搶佔先機，而且為了確保品質，我們可能需要同步減少一些非核心功能。」</div>    </div>
-<div class="action-box"><span class="label">下次這樣用</span>下次想反駁別人時，先把嘴邊的「但是」、「可是」吞下去，換成「是的，而且」，你會發現對方的語氣瞬間變得柔軟，對話也更容易達成共識。</div><p class="know-caveat">⚠ 若遇到對方提出明顯違法或嚴重錯誤的方針時，仍需及時且明確地提出專業警告，不宜盲目附和。</p>  </article>
+    <div class="know-top"><span class="know-cat">歷史與文化典故</span></div>
+    <h3 class="know-title">為什麼主管愛用「名義上」的職稱？揭開薪水與職稱的職場歷史</h3>
+<p class="know-hook">你有沒有發現，有些公司給的職稱聽起來威風凜凜，像是「資深專案總監」，但領的薪水卻讓人懷疑人生？其實，這套「用職稱換薪水」的把戲，早在幾百年前的工匠工會就已經玩過了。</p>    <div class="prose">
+<p>在中世紀歐洲的工學徒制度中，工匠想要晉升必須付出高昂的「作品費」並舉辦宴席，許多人根本負擔不起，於是工會發明了「名義大師」這類空有頭銜卻沒有實權與等值福利的階級。</p><p>這種制度流傳至今，現代企業常利用人類對「社會地位」的心理渴望，用好聽的職稱來替代實質的薪資調幅，藉此降低人事成本並提高員工的向心力。</p><p>看穿這個歷史文化，能幫我們在職場談判時保持清醒：不要被虛幻的頭銜沖昏頭，實質的薪資與福利才是保障生活的關鍵。</p><div class="eg"><span class="eg-label">例</span>面試時公司主動將你的職稱從「專員」升格為「副理」，但薪水卻維持不變。</div><div class="eg"><span class="eg-label">例</span>朋友在名片上印著氣派的「總監」，但其實手下沒有半個兵，公司也沒編列相應的預算。</div>    </div>
+<div class="action-box"><span class="label">下次這樣用</span>下次跳槽或談加薪時，如果老闆用「這個職位對你的履歷很有幫助」來壓低薪資，記得溫和但堅定地把焦點拉回實質數字：「職稱很好聽，但房東只收新台幣現金。」</div><p class="know-caveat">⚠ 部分新創公司因為編制小、一人多職，確實會給予較大的職稱，建議同時評估實際權責與產業行情再做判斷。</p>  </article>
 
 
   <div class="section-eyebrow">新鮮發現 · GitHub / Hacker News</div>
   <article class="find-card">
     <div class="find-top">
-      <span class="find-kind">開發者工具</span>
-      <span class="find-src">Hacker News · ▲ 230</span>
+      <span class="find-kind">前端工具</span>
+      <span class="find-src">GitHub · ★ 915</span>
     </div>
-    <h3 class="find-name"><a href="https://github.com/weavon/weavon" target="_blank" rel="noopener">Weavon ↗</a></h3>
-    <p class="find-one">用 Rust 寫成的 Pandoc 替代品，體積極小且支援無 TeX 直接輸出 PDF</p>
+    <h3 class="find-name"><a href="https://github.com/antfu/img-auto-parallax" target="_blank" rel="noopener">antfu/img-auto-parallax ↗</a></h3>
+    <p class="find-one">一個開箱即用的 WebComponent，能為網頁上的任何照片直接在裝置端即時加入深度與視差滾動效果。</p>
     <div class="find-body">
-<p><b>為什麼有趣</b>Pandoc 官方版本動輒接近 200MB 且輸出 PDF 往往需要安裝龐大的 TeX Live。Weavon 把這件事壓縮成一個僅 9.3 MB、無額外執行階段依賴的單一執行檔，速度還快上 15 到 50 倍，對文件工作者是一大福音。</p><p><b>可以怎麼用</b>如果你平常需要頻繁將 Markdown 轉換成不同格式或產生 PDF，可以直接用它替換掉系統中的 Pandoc。它支援 52 種輸入格式與 77 種輸出格式，能無痛融入現有的文件生成工作流。</p><p class="find-caveat"><b>留意</b>依專案介紹為 safe Rust 寫成，目前主要針對 macOS ARM64 等環境進行優化，極端複雜的自定義模板相容性仍需實際測試。</p>    </div>
-<a class="find-discuss" href="https://news.ycombinator.com/item?id=50762625" target="_blank" rel="noopener">看 HN 討論 →</a>  </article>
+<p><b>為什麼有趣</b>由知名前端開發者 antfu 推出，巧妙利用瀏覽器的網頁技術與深度估計，不用複雜設定就能讓靜態圖片瞬間活過來，呈現流暢的動態視覺。</p><p><b>可以怎麼用</b>你可以將它直接嵌入到個人作品集、部落格或相簿藝廊中，讓平面的照片隨著使用者的滑鼠或裝置傾斜產生立體的 3D 視覺互動。</p><p class="find-caveat"><b>留意</b>依專案介紹，需依賴現代瀏覽器的網頁端渲染能力，實際效果可能受限於使用者端裝置的效能。</p>    </div>
+  </article>
   <article class="find-card">
     <div class="find-top">
       <span class="find-kind ai">AI 工具</span>
-      <span class="find-src">GitHub · ★ 682</span>
+      <span class="find-src">GitHub · ★ 759</span>
     </div>
-    <h3 class="find-name"><a href="https://github.com/Root0ne/gguf-radar" target="_blank" rel="noopener">gguf-radar ↗</a></h3>
-<div class="find-repo">Root0ne/gguf-radar</div>    <p class="find-one">不需執行 LLM 就能掃描 GGUF 模型檔案中的隱藏惡意軟體與受汙染聊天模板的安全工具</p>
+    <h3 class="find-name"><a href="https://github.com/sarvarbekabdupattoyev/dictator-win" target="_blank" rel="noopener">sarvarbekabdupattoyev/dictator-win ↗</a></h3>
+    <p class="find-one">一款專為 Windows 設計的電腦 AI 語音助理，讓你用講的就能在任何應用程式中直接打字。</p>
     <div class="find-body">
-<p><b>為什麼有趣</b>隨著開源模型生態蓬勃，供應鏈安全成為隱憂，許多下載的模型可能藏有惡意載荷或中毒的聊天模板。這個工具能在不實際載入或執行模型的情況下進行靜態檢查，並自動建立乾淨的 GGUF 副本。</p><p><b>可以怎麼用</b>如果你經常從 Hugging Face 下載各種開源 GGUF 模型在本地運行，可以將這個工具納入下載後的安全檢驗流程，防範惡意模型帶來的資安風險。</p><p class="find-caveat"><b>留意</b>專注於特定模型檔案的靜態分析與防護，對於新型態、未知的混淆手法仍可能存在檢測盲區。</p>    </div>
+<p><b>為什麼有趣</b>它整合了語音轉文字（如 Whisper）與大語言模型，不僅支援全局語音輸入，還能串接 Telegram 依照你的規則運作，把口語流暢轉化為實際文字與指令。</p><p><b>可以怎麼用</b>當你在電腦上需要回覆冗長郵件、寫文件或在聊天軟體溝通時，可以直接用說的取代打字，大幅提升日常工作與輸入的效率。</p><p class="find-caveat"><b>留意</b>需要配合 Windows 環境及對應的 AI 模型與 Telegram 設定才能發揮完整功能。</p>    </div>
   </article>
   <p class="legend"><a href="discover.html">看過去的發現與知識 →</a></p>
 
@@ -109,7 +127,7 @@
 <footer class="site-footer">
   <div class="wrap">
     每日三理 · Theoria。第 1 天完整入門、第 2、3 天往更深推、每段都把話講透並配例子 ＋ 間隔回想複習。<br>
-    內容由 AI 每日生成、停在概念層級以求準確；不引用無法查證的具體研究數字。　更新於 2026-12-05。  </div>
+    內容由 AI 每日生成、停在概念層級以求準確；不引用無法查證的具體研究數字。　更新於 2026-12-06。  </div>
 </footer>
 
 <script src="assets/app.js"></script>
