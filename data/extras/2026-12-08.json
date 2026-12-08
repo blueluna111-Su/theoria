@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "knowledge": {
+    "title": "電腦當機、網頁全關？一鍵救回剛才分頁的秘密快捷鍵",
+    "hook": "手殘黨必學！不小心把整個瀏覽器視窗關掉，或電腦突然當機重開，難道剛才查的十幾個分頁就這樣永遠消失了嗎？",
+    "body": [
+      "現代瀏覽器（如 Chrome、Edge、Firefox）其實都有強大的記憶功能，只要按下專屬的恢復快捷鍵，就能依照關閉的順序，一個個把剛才的分頁「吐」回來。這個功能背後的原理是瀏覽器會在記憶體中保留一個近期關閉分頁的暫存堆疊，讓你可以隨時反悔。",
+      "你不需要再辛苦去「歷史紀錄」裡面大海撈針，只要雙手不用離開鍵盤，就能瞬間回到剛才被打斷的工作狀態，省下大量重新搜尋的時間。"
+    ],
+    "examples": [
+      "在 Windows 電腦上，只要同時按下 Ctrl + Shift + T，剛剛關掉的分頁就會立刻復活，多按幾次就能把之前關的分頁依序找回來。",
+      "如果是 Mac 使用者，則只要按 Command + Shift + T，就能達到完全一樣的救回效果。"
+    ],
+    "takeaway": "下次不小心手殘關錯分頁，先別慌張！立刻按下 Ctrl + Shift + T（Mac 為 Command + Shift + T），就能秒速救回剛才的分頁。",
+    "caveat": "如果你開啟的是「無痕模式」（Incognito），因為瀏覽器不會記錄瀏覽紀錄與暫存，關閉後就無法用這招救回喔！",
+    "category": "工具與效率"
+  },
+  "finds": [
+    {
+      "name": "seeARMS/keystone",
+      "kind": "智慧家庭",
+      "is_ai": true,
+      "one_liner": "專為 UniFi Protect 設計的免費開源虛擬 AI 鑰匙與連接埠，支援本地模型的平易近人自然語言搜尋。",
+      "why": "它能讓智慧監控系統結合本地 AI 模型，提供平易近人的自然語言搜尋、事件描述與第三方相機偵測，不必依賴雲端就能享有高階的視覺辨識功能。",
+      "use": "如果你家裡架設了 Homelab 並使用 UniFi Protect 監控系統，可以透過它用日常語言來查詢攝影機事件，讓監控紀錄變得更直覺易搜。",
+      "caveat": "需要具備一定的 Homelab 架設與本地模型運行經驗。",
+      "source": "GitHub",
+      "url": "https://github.com/seeARMS/keystone",
+      "discuss_url": null,
+      "score": 1339,
+      "repo": "seeARMS/keystone"
+    },
+    {
+      "name": "Low-Poly Version of Helsinki",
+      "kind": "資料視覺化",
+      "is_ai": false,
+      "one_liner": "結合赫爾辛基開放城市資料與即時大眾運輸位置，打造而成的低面數（Low-Poly）3D 城市視覺化專案。",
+      "why": "作者巧妙運用城市開放資料與即時交通數據流，將冰冷的地理與車輛資料轉化為極具設計感、充滿美學的 Low-Poly 3D 風格視覺展示。",
+      "use": "適合前端開發者、資料視覺化愛好者或城市規劃研究者參考，用來啟發如何將嚴肅的即時開放數據變得生動且具有互動美感。",
+      "caveat": "目前主要為展示性質的創意專案，依專案介紹。",
+      "source": "Hacker News",
+      "url": "https://helsinki.catjam.fi/",
+      "discuss_url": "https://news.ycombinator.com/item?id=50792969",
+      "score": 136,
+      "repo": null
+    }
+  ]
+}

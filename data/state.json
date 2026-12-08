@@ -11,10 +11,10 @@
   "review_cards_per_day": 1,
   "current": {
     "active": [
-      "law-of-small-numbers"
+      "terror-management-theory"
     ],
-    "day": 3,
-    "cycle_started": "2026-12-05"
+    "day": 1,
+    "cycle_started": "2026-12-08"
   },
   "completed": [
     {
@@ -647,13 +647,13 @@
     {
       "id": "paradox-of-choice",
       "completed_date": "2026-08-23",
-      "last_seen": "2026-09-23",
+      "last_seen": "2026-12-08",
       "review_due": [
         "2026-08-30",
         "2026-09-13",
         "2026-10-22"
       ],
-      "reviews_done": 2
+      "reviews_done": 3
     },
     {
       "id": "scarcity-principle",
@@ -1567,6 +1567,17 @@
         "2027-02-03"
       ],
       "reviews_done": 0
+    },
+    {
+      "id": "law-of-small-numbers",
+      "completed_date": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "review_due": [
+        "2026-12-15",
+        "2026-12-29",
+        "2027-02-06"
+      ],
+      "reviews_done": 0
     }
   ],
   "used_ids": [
@@ -1711,20 +1722,21 @@
     "fitts-law",
     "entropy",
     "logic-of-collective-action",
-    "law-of-small-numbers"
+    "law-of-small-numbers",
+    "terror-management-theory"
   ],
-  "last_run_date": "2026-12-07",
+  "last_run_date": "2026-12-08",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "cards": [
       {
-        "id": "hermeneutics",
-        "completed_date": "2026-09-30",
-        "nth": 2,
-        "distance_days": 35
+        "id": "paradox-of-choice",
+        "completed_date": "2026-08-23",
+        "nth": 3,
+        "distance_days": 76
       }
     ]
   }
