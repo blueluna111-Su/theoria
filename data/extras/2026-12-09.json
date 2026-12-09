@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-09",
+  "knowledge": {
+    "title": "炒青菜要先加鹽還是後加鹽？搞錯順序難怪菜盤總是水汪汪",
+    "hook": "每次炒青菜，鍋子裡總會莫名其妙多出一灘水，青菜變得軟爛又沒脆度？問題可能出在你「放鹽巴」的時間點！",
+    "body": [
+      "鹽巴具有高滲透壓特性，當你在炒菜過程中太早加入鹽巴，細胞外的鹽分濃度高於細胞內，便會透過滲透作用把青菜細胞內的水分強力抽出來，導致菜葉迅速脫水、變軟。",
+      "如果你喜歡吃口感爽脆、翠綠的炒青菜，正確的做法應該是「起鍋前再放鹽」。這樣既能讓調味均勻附著在表面，又能把水分緊緊鎖在菜葉的細胞裡，避免鍋內變成水煮青菜。"
+    ],
+    "examples": [
+      "炒空心菜或高麗菜時，如果一開始就加鹽，不到一分鐘就會看到鍋底積滿菜汁。",
+      "如果習慣先放鹽調味，青菜往往需要炒更久才能熟，結果就是葉子過老、顏色變黃。"
+    ],
+    "takeaway": "以後炒青菜時，請忍住手癢，把鹽巴留在菜餚即將起鍋前的最後十秒再撒下去，就能輕鬆炒出餐廳等級的清脆口感。",
+    "caveat": null,
+    "category": "飲食與營養"
+  },
+  "finds": [
+    {
+      "name": "atomsprout/vphone-windows",
+      "kind": "硬體與模擬",
+      "is_ai": false,
+      "one_liner": "能在 x86-64 Windows 電腦上以視窗化 App 完整執行 iOS 的虛擬 iPhone 模擬器。",
+      "why": "它透過 QEMU 進行模擬，並利用 Vulkan 進行 GPU 渲染，讓使用者能在 Windows 桌面直接操作完整的 iOS 系統，突破了以往跨平台的極限。",
+      "use": "適合跨平台開發者、測試人員，或是想在 Windows 上直接體驗 iOS 應用的使用者。你可以把它當成一個獨立的視窗化虛擬機來操作。",
+      "caveat": "需要一定的系統配置與技術背景來架設 QEMU 與 Vulkan 環境，且依專案介紹為開源專案，效能與穩定度可能視硬體而定。",
+      "source": "GitHub",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "discuss_url": null,
+      "score": 1353,
+      "repo": "atomsprout/vphone-windows"
+    },
+    {
+      "name": "NebuSec/ArtexPot",
+      "kind": "AI 應用",
+      "is_ai": true,
+      "one_liner": "專門用來「反向駭回」攻擊性 AI 代理（Hacking Agent）的蜜罐系統。",
+      "why": "在 AI 代理被廣泛應用的時代，資安攻防也升級到 AI 對抗 AI。這款工具不只是被動防守，而是主動針對攻擊端進行反向獵捕與干擾，相當具有前瞻性。",
+      "use": "適合資安研究員與企業防守團隊，用來佈署在測試環境中，誘捕並分析惡意 AI 代理的攻擊行為，藉此強化整體的資安防禦。",
+      "caveat": "屬於高度專門的資安防禦工具，需要具備資安與 AI 代理運作的專業知識才能正確配置與解讀數據。",
+      "source": "GitHub",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "discuss_url": null,
+      "score": 1257,
+      "repo": "NebuSec/ArtexPot"
+    }
+  ]
+}
