@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肥尾分布 · 每日三理</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand"><h1>每日三理</h1><span class="en">Theoria</span></div>
+    <nav class="nav">
+      <a href="../index.html">今日</a>
+      <a href="../archive.html" class="active">歷史</a>
+      <a href="../discover.html">發現</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <a class="back-link" href="../archive.html">← 回理論庫</a>
+    <div class="date">進行中 · 第 1 天 / 3</div>
+    <div class="lead">回頭重讀這則理論的完整三天弧。（這則正在進行中，目前到第 1 天，其餘分頁解鎖後可讀。）</div>
+  </section>
+
+    <article class="theory" data-tabs>
+    <div class="card-head">
+      <div>
+        <div class="theory-name">肥尾分布<span class="en">Fat-Tailed Distributions</span></div>
+        <div class="theory-meta">Benoit Mandelbrot · 1963</div>
+      </div>
+      <span class="tag tag--stats">機率·風險</span>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="d1"><span class="tab-day">第 1 天</span><span class="tab-sub"> · 入門全貌</span></button>
+      <button class="tab-btn locked" disabled title="第 2 天 · 明天解鎖"><span class="tab-day">🔒 第 2 天</span><span class="tab-sub"> · 明天解鎖</span></button>
+      <button class="tab-btn locked" disabled title="第 3 天 · 後天解鎖"><span class="tab-day">🔒 第 3 天</span><span class="tab-sub"> · 後天解鎖</span></button>
+    </div>
+
+    <div class="tab-panel active" data-panel="d1">
+      <div class="prose"><p><strong>肥尾分布描述的是極端事件發生的機率，遠高於傳統常態分配（鐘形曲線）所預期的頻率。</strong>多數人直覺習慣鐘形曲線，認為極端偏差如極高或極低的數值會隨著距離平均數增加而呈指數級遞減。但在肥尾分布中，尾端（代表極端事件）的厚度顯著增加，意味著百年一遇的災難可能在短短幾年內重複發生。這是因為系統內部的各個元件高度連動，單一節點崩潰會引發連鎖反應，而非各自獨立。</p><div class="eg"><span class="eg-label">例</span>假設某股票每日波動的傳統模型預測，單日跌幅超過 10% 的機率是「每 10,000 年發生一次」（假設數字），這讓投資人誤以為極其安全。</div><div class="eg"><span class="eg-label">例</span>然而在肥尾分布的真實市場中，連鎖拋售會讓這種「萬年難得一遇」的崩盤，在投資人短短 40 年的職業生涯中發生了 3 次（假設數字），徹底擊碎常態分配的預期。</div><p><strong>由數學家班瓦·曼德布洛特（Benoit Mandelbrot）於 1963 年提出，徹底挑戰了傳統金融與風險管理的基石。</strong>曼德布洛特在研究棉花價格與金融市場時發現，價格變動不符合正態分佈的「溫和變異數」，而是具有跳躍性與極端聚集性。傳統統計學依賴均值與變異數（如常態分配），但在肥尾分布中，變異數可能是無限大或無法定義。這代表樣本數再多，也無法準確代表母體，過去的歷史數據無法拿來預測未來。</p><div class="eg"><span class="eg-label">例</span>假設某保險公司用常態分配計算理賠風險，過去 10 年每年理賠金都在 1,000 萬元左右波動（假設數字）。</div><div class="eg"><span class="eg-label">例</span>曼德布洛特理論指出這種計算方式忽略了肥尾，一旦發生如超級大地震或世紀瘟疫等極端事件，單一年度的理賠金會瞬間暴增到 50 億元，直接讓保險公司破產（假設數字）。</div><p><strong>肥尾分布的核心運作機制在於「非線性互動」與「冪律（Power Law）遞減」，讓少數巨型事件主導整體結果。</strong>在常態分布中，平均數代表多數，極端值只佔極少數；但在肥尾的冪律世界裡，少數的極端事件加起來的影響力，會大過其餘所有事件的總和。這代表我們無法用「平均人」或「平均狀況」來做決策，因為系統的走向往往被那 1% 的極端極端值所決定。</p><div class="eg"><span class="eg-label">例</span>假設一個軟體專案團隊的工程師修復 Bug 的時間，如果符合肥尾分布，多數簡單 Bug 只需要 1 小時（假設數字）。</div><div class="eg"><span class="eg-label">例</span>但那少數 1% 的底層架構衝突 Bug，花費的時間可能是 500 小時，這單一事件的耗時會超過其他所有 Bug 花費時間的總和（假設數字）。</div><p><strong>面對肥尾分布，傳統「先求平均、再看標準差」的風險控管方法全面失效，必須轉向保留充足的「安全邊際」。</strong>因為極端事件的發生機率雖然低，但其造成的破壞力是毀滅性的，一旦發生就無法承受。因此，日常決策不能只看「預期值」（期望值），而必須把「最壞情況下的存活能力」放在第一位。這意味著我們需要主動降低槓桿、增加冗餘，甚至刻意犧牲一點效率來換取韌性。</p><div class="eg"><span class="eg-label">例</span>假設一家物流公司平常運送成本最佳化，車隊隨時保持 100% 滿載，沒有任何備用車輛與司機（假設數字）。</div><div class="eg"><span class="eg-label">例</span>當遇到罷工或暴雪等肥尾事件時，因為缺乏安全邊際，所有訂單全面違約並面臨天價罰款，直接倒閉；而有 30% 閒置車隊的同業雖平常成本較高，卻能趁機吃下市場（假設數字）。</div></div>
+      <div class="mnemonic">🔑 一句話記憶點：<b>極端事件不稀奇，肥尾分布吃掉你；平均數字會騙人，安全邊際保小命。</b></div>
+    </div>
+
+
+  </article>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">每日三理 · Theoria — 更新於 2026-12-11</div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
