@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-13",
+  "knowledge": null,
+  "finds": [
+    {
+      "name": "Turning an old iPad into an always-on wall dashboard",
+      "kind": "生活應用",
+      "is_ai": false,
+      "one_liner": "將塵封的老舊 iPad 變身為 24 小時運作的常駐牆面儀表板。",
+      "why": "作者利用舊款 2013 iPad mini 2（僅剩 iOS 12 與 1GB RAM），透過編譯成極小體積的 Preact 網頁與 Safari 12 相容性設計，打造出能長駐運作而不重整的 PWA 網頁儀表板，完美賦予老硬體新生命。",
+      "use": "如果你家裡剛好有被淘汰、螢幕卻依然漂亮的舊平板，可以參考此概念將它設定為全螢幕 PWA，掛在牆上用來顯示天氣、行事曆或智慧家庭狀態。",
+      "caveat": "需要有一定的網頁技術或依照作者的開源說明進行設定才能順利在舊版 Safari 上運行。",
+      "source": "Hacker News",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "discuss_url": "https://news.ycombinator.com/item?id=50863119",
+      "score": 95,
+      "repo": null
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "kind": "AI 工具",
+      "is_ai": true,
+      "one_liner": "在你睡覺時自動消耗剩餘的 AI 額度，把筆記中的想法轉化為實際專案。",
+      "why": "這是一個結合自動化與 AI 代理（如 Claude Code）的 Rust 命令列工具，專門設計來解決開發者常浪費掉未用完的 AI Token 的痛點，非常有創意地利用閒置時間幫忙寫扣。",
+      "use": "在睡前將你平時記錄靈感或待辦事項的筆記整理好，交給這個工具在背景自動運作，隔天醒來就能看見 AI 幫你把想法初步落實成專案雛形。",
+      "caveat": "屬於較為實驗性質的開發者工具，且需注意深夜自動化執行 AI 任務時的 Token 額度消耗與安全邊界。",
+      "source": "GitHub",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "discuss_url": null,
+      "score": 1113,
+      "repo": "erkamyaman/sleepytoken"
+    }
+  ]
+}
