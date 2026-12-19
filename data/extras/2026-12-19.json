@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "knowledge": {
+    "title": "洋蔥切了讓你淚流滿面？廚房流言「含在嘴裡」根本沒用，這樣切才真正不流淚",
+    "hook": "每次切洋蔥就像在洋蔥面前開了演唱會一樣淚流滿面，試過嘴裡含水、旁邊放蠟燭，結果切沒兩下眼淚還是直流？",
+    "body": [
+      "洋蔥會讓人流淚，是因為它的細胞裡含有胺基酸亞 sulfoxides 和酶。當你用刀切開細胞時，這兩種物質會碰撞並瞬間化學反應，產生一種刺激性氣體（辛硫醛 S-氧化物）。",
+      "這種氣體飄到眼睛接觸到水分後，會轉變成微量的硫酸，刺激淚腺拼命分泌眼淚來保護眼睛。坊間流傳的嘴含開水或口香糖，根本無法阻止氣體飄進眼睛，完全是心理安慰。",
+      "想要真正不流淚，關鍵在於「減少氣體揮發」或「改變氣體流向」。利用銳利的刀子減少對細胞壁的擠壓破壞，或是把洋蔥先冰過降低化學反應速度，才是科學解法。"
+    ],
+    "examples": [
+      "切洋蔥前把整顆洋蔥放進冰箱冷藏 30 分鐘，低溫能讓刺激性氣體的釋放速度大幅降低。",
+      "拿出家裡最鋒利的刀子來切，用「推拉」而不是「死壓」的方式切開，能減少細胞被壓碎時噴發出大量刺激氣體。"
+    ],
+    "takeaway": "下次切洋蔥前，先把洋蔥冰鎮並用利刀處理，或者戴上游泳眼鏡（物理隔絕氣體），保證你能優雅地下廚不再哭泣。",
+    "caveat": null,
+    "category": "飲食與營養"
+  },
+  "finds": [
+    {
+      "name": "jonathanmuller/NoModem",
+      "kind": "硬體",
+      "is_ai": false,
+      "one_liner": "只要 5 美元的 ESP32-S3，不用數據機晶片和 SIM 卡就能透過 Wi-Fi 跑軟體定義的 LTE 手機通訊。",
+      "why": "它透過軟體將常見的 Wi-Fi 晶片變成軟體定義的 LTE 電話，支援 SoftSIM、真實 IP、UDP 與 TCP socket，還附帶僅接收的基地台掃描器，極具極客精神與實驗性。",
+      "use": "你可以用它來研究底層無線通訊協定，或在低成本的硬體上嘗試不需傳統電信模組的聯網與通訊實驗。",
+      "caveat": "需要一定的嵌入式開發與 C 語言背景，且主要為實驗性專案。",
+      "source": "GitHub",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "discuss_url": null,
+      "score": 2397,
+      "repo": "jonathanmuller/NoModem"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "kind": "AI 工具",
+      "is_ai": true,
+      "one_liner": "能在你自己的電腦上將文字轉為整首歌曲，串流速度比播放還要快的本機 AI 音樂生成工具。",
+      "why": "結合了 looped 2B 語言模型、DiT 與音訊解碼器，並支援 MLX、PyTorch/vLLM 與 C++，讓使用者不需依賴雲端就能快速在本地端生成音樂。",
+      "use": "適合創作者、音樂愛好者或開發者在本地端實驗文字轉音樂，快速構思旋律或製作背景音樂原型。",
+      "caveat": "需要一定的硬體規格（如相容的 GPU 或 Apple Silicon）來跑本機大模型。",
+      "source": "GitHub",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "discuss_url": null,
+      "score": 4686,
+      "repo": "ACE-Music/ACE-Music-V1-Flash"
+    }
+  ]
+}
