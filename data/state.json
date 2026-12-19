@@ -11,10 +11,10 @@
   "review_cards_per_day": 1,
   "current": {
     "active": [
-      "nudge-theory"
+      "nonviolent-communication"
     ],
-    "day": 3,
-    "cycle_started": "2026-12-17"
+    "day": 1,
+    "cycle_started": "2026-12-20"
   },
   "completed": [
     {
@@ -680,13 +680,13 @@
     {
       "id": "jobs-to-be-done",
       "completed_date": "2026-08-26",
-      "last_seen": "2026-09-30",
+      "last_seen": "2026-12-20",
       "review_due": [
         "2026-09-02",
         "2026-09-16",
         "2026-10-25"
       ],
-      "reviews_done": 2
+      "reviews_done": 3
     },
     {
       "id": "cognitive-load-theory",
@@ -1600,6 +1600,17 @@
         "2027-02-15"
       ],
       "reviews_done": 0
+    },
+    {
+      "id": "nudge-theory",
+      "completed_date": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "review_due": [
+        "2026-12-27",
+        "2027-01-10",
+        "2027-02-18"
+      ],
+      "reviews_done": 0
     }
   ],
   "used_ids": [
@@ -1747,20 +1758,21 @@
     "law-of-small-numbers",
     "terror-management-theory",
     "fat-tails",
-    "nudge-theory"
+    "nudge-theory",
+    "nonviolent-communication"
   ],
-  "last_run_date": "2026-12-19",
+  "last_run_date": "2026-12-20",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "cards": [
       {
-        "id": "stress-inoculation-training-sit",
-        "completed_date": "2026-10-03",
-        "nth": 2,
-        "distance_days": 40
+        "id": "jobs-to-be-done",
+        "completed_date": "2026-08-26",
+        "nth": 3,
+        "distance_days": 81
       }
     ]
   }
