@@ -13,7 +13,7 @@
     "active": [
       "nonviolent-communication"
     ],
-    "day": 1,
+    "day": 2,
     "cycle_started": "2026-12-20"
   },
   "completed": [
@@ -691,13 +691,13 @@
     {
       "id": "cognitive-load-theory",
       "completed_date": "2026-08-26",
-      "last_seen": "2026-09-30",
+      "last_seen": "2026-12-21",
       "review_due": [
         "2026-09-02",
         "2026-09-16",
         "2026-10-25"
       ],
-      "reviews_done": 2
+      "reviews_done": 3
     },
     {
       "id": "moral-hazard",
@@ -1761,18 +1761,18 @@
     "nudge-theory",
     "nonviolent-communication"
   ],
-  "last_run_date": "2026-12-20",
+  "last_run_date": "2026-12-21",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "cards": [
       {
-        "id": "jobs-to-be-done",
+        "id": "cognitive-load-theory",
         "completed_date": "2026-08-26",
         "nth": 3,
-        "distance_days": 81
+        "distance_days": 82
       }
     ]
   }
