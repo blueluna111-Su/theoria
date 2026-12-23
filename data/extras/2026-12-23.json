@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-23",
+  "knowledge": {
+    "title": "公共場所的手機充電站安全：別讓「果汁劫持」偷走你的資料",
+    "hook": "手機沒電時，看到機場或咖啡廳的免費USB充電孔就想插上去？小心，你餵給手機的不只是電，還有駭客想要的全部個資！",
+    "body": [
+      "這種攻擊手法被資安界稱為「果汁劫持」（Juice Jacking）。因為我們常把手機稱為 Juice（果汁），當你將手機用 USB 線插到不知名的公共充電孔時，這條線除了輸送電力，同時也建立了一條資料傳輸通道。",
+      "駭客可以在這些偽裝或被竄改的充電樁內部加裝小型晶片，當你接上瞬間，惡意程式就能在短短幾秒內植入手機，或者神不知鬼不覺地把你的照片、通訊錄、甚至密碼全部拷貝走。"
+    ],
+    "examples": [
+      "在機場等待登機時，隨手拿起候機室座位旁不知名的 USB 插槽幫手機充電。",
+      "逛街時使用夜市或商場提供的免費「充電站」，插上後手機跳出「信任這台電腦嗎？」的提示卻沒多想就按了確定。"
+    ],
+    "takeaway": "出門在外如果手機沒電，優先使用自己隨身攜帶的「充電頭」插一般插座，或使用行動電源；如果非得用 USB 孔，請自備「阻斷資料傳輸的 USB 保險套（Data Blocker）」，它能物理性封鎖資料針腳，只留電力。",
+    "caveat": "若是使用自己的充電頭連接正常插座充電則是安全的，此風險僅限於直接將手機連接到未知的 USB 傳輸孔。",
+    "category": "科技與資安"
+  },
+  "finds": [
+    {
+      "name": "Native macOS Immich App",
+      "kind": "生活應用",
+      "is_ai": false,
+      "one_liner": "為自架相簿服務 Immich 打造的原生 macOS 桌面客戶端。",
+      "why": "自架相簿服務 Immich 非常熱門，但長期以來主要依賴網頁版或行動端，作者因為懷念 Mac 原生 Photos.app 的流暢體驗，特別開發了這款 Mac 原生應用程式，並提供免費的 TestFlight 測試。",
+      "use": "如果你有自架 Immich 伺服器，現在可以直接在 Mac 上用更像原生相簿的方式瀏覽、管理照片與回憶。",
+      "caveat": "目前仍透過 TestFlight 測試中，需要自己擁有運作中的 Immich 伺服器才能搭配使用。",
+      "source": "Hacker News",
+      "url": "https://semblense.ricobeck.de",
+      "discuss_url": "https://news.ycombinator.com/item?id=51008514",
+      "score": 85,
+      "repo": null
+    },
+    {
+      "name": "lowb",
+      "kind": "效率工具",
+      "is_ai": true,
+      "one_liner": "聚合各大 AI 訂閱卡網、小店行情與 API 中轉站的即時比價雷達。",
+      "why": "面對五花門的 ChatGPT Plus/Pro、Claude、Gemini 與各種 API 中轉站，價格和可用率經常變動。這個工具聚合了上千個卡網、數萬筆商品報價，還提供 90 天價格歷史與可用率監控，幫使用者省去找便宜管道的時間。",
+      "use": "當你想購買或續訂 ChatGPT、Claude 等 AI 服務，或是尋找高性價比的 API 中轉站時，可以先來這裡比價，找出當前最低價與有貨的渠道。",
+      "caveat": "第三方卡網與 API 中轉站存在一定的帳號安全與服務穩定性風險，使用前請自行評估。",
+      "source": "GitHub",
+      "url": "https://github.com/xuliang2024/lowb",
+      "discuss_url": null,
+      "score": 1019,
+      "repo": "xuliang2024/lowb"
+    }
+  ]
+}

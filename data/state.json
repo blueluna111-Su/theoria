@@ -11,10 +11,10 @@
   "review_cards_per_day": 1,
   "current": {
     "active": [
-      "nonviolent-communication"
+      "salutogenesis"
     ],
-    "day": 3,
-    "cycle_started": "2026-12-20"
+    "day": 1,
+    "cycle_started": "2026-12-23"
   },
   "completed": [
     {
@@ -1241,13 +1241,13 @@
     {
       "id": "tragedy-of-the-anticommons",
       "completed_date": "2026-10-19",
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-23",
       "review_due": [
         "2026-10-26",
         "2026-11-09",
         "2026-12-18"
       ],
-      "reviews_done": 0
+      "reviews_done": 1
     },
     {
       "id": "feature-positive-effect",
@@ -1611,6 +1611,17 @@
         "2027-02-18"
       ],
       "reviews_done": 0
+    },
+    {
+      "id": "nonviolent-communication",
+      "completed_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "review_due": [
+        "2026-12-30",
+        "2027-01-13",
+        "2027-02-21"
+      ],
+      "reviews_done": 0
     }
   ],
   "used_ids": [
@@ -1759,20 +1770,21 @@
     "terror-management-theory",
     "fat-tails",
     "nudge-theory",
-    "nonviolent-communication"
+    "nonviolent-communication",
+    "salutogenesis"
   ],
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-23",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "cards": [
       {
-        "id": "moral-hazard",
-        "completed_date": "2026-08-26",
-        "nth": 3,
-        "distance_days": 82
+        "id": "tragedy-of-the-anticommons",
+        "completed_date": "2026-10-19",
+        "nth": 1,
+        "distance_days": 65
       }
     ]
   }
