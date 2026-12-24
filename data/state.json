@@ -13,7 +13,7 @@
     "active": [
       "salutogenesis"
     ],
-    "day": 1,
+    "day": 2,
     "cycle_started": "2026-12-23"
   },
   "completed": [
@@ -1252,13 +1252,13 @@
     {
       "id": "feature-positive-effect",
       "completed_date": "2026-10-19",
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-24",
       "review_due": [
         "2026-10-26",
         "2026-11-09",
         "2026-12-18"
       ],
-      "reviews_done": 0
+      "reviews_done": 1
     },
     {
       "id": "just-world-hypothesis",
@@ -1773,18 +1773,18 @@
     "nonviolent-communication",
     "salutogenesis"
   ],
-  "last_run_date": "2026-12-23",
+  "last_run_date": "2026-12-24",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "cards": [
       {
-        "id": "tragedy-of-the-anticommons",
+        "id": "feature-positive-effect",
         "completed_date": "2026-10-19",
         "nth": 1,
-        "distance_days": 65
+        "distance_days": 66
       }
     ]
   }
