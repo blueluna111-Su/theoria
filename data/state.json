@@ -13,7 +13,7 @@
     "active": [
       "salutogenesis"
     ],
-    "day": 2,
+    "day": 3,
     "cycle_started": "2026-12-23"
   },
   "completed": [
@@ -1263,13 +1263,13 @@
     {
       "id": "just-world-hypothesis",
       "completed_date": "2026-10-19",
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-25",
       "review_due": [
         "2026-10-26",
         "2026-11-09",
         "2026-12-18"
       ],
-      "reviews_done": 0
+      "reviews_done": 1
     },
     {
       "id": "polyvagal-theory",
@@ -1773,18 +1773,18 @@
     "nonviolent-communication",
     "salutogenesis"
   ],
-  "last_run_date": "2026-12-24",
+  "last_run_date": "2026-12-25",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "cards": [
       {
-        "id": "feature-positive-effect",
+        "id": "just-world-hypothesis",
         "completed_date": "2026-10-19",
         "nth": 1,
-        "distance_days": 66
+        "distance_days": 67
       }
     ]
   }
