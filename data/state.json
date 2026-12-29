@@ -11,10 +11,10 @@
   "review_cards_per_day": 1,
   "current": {
     "active": [
-      "deliberate-practice"
+      "the-medium-is-the-message"
     ],
-    "day": 3,
-    "cycle_started": "2026-12-26"
+    "day": 1,
+    "cycle_started": "2026-12-29"
   },
   "completed": [
     {
@@ -713,13 +713,13 @@
     {
       "id": "hedonic-adaptation",
       "completed_date": "2026-08-29",
-      "last_seen": "2026-10-04",
+      "last_seen": "2026-12-29",
       "review_due": [
         "2026-09-05",
         "2026-09-19",
         "2026-10-28"
       ],
-      "reviews_done": 2
+      "reviews_done": 3
     },
     {
       "id": "groupthink",
@@ -1633,6 +1633,17 @@
         "2027-02-24"
       ],
       "reviews_done": 0
+    },
+    {
+      "id": "deliberate-practice",
+      "completed_date": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "review_due": [
+        "2027-01-05",
+        "2027-01-19",
+        "2027-02-27"
+      ],
+      "reviews_done": 0
     }
   ],
   "used_ids": [
@@ -1783,20 +1794,21 @@
     "nudge-theory",
     "nonviolent-communication",
     "salutogenesis",
-    "deliberate-practice"
+    "deliberate-practice",
+    "the-medium-is-the-message"
   ],
-  "last_run_date": "2026-12-28",
+  "last_run_date": "2026-12-29",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "cards": [
       {
-        "id": "self-handicapping",
-        "completed_date": "2026-10-06",
-        "nth": 2,
-        "distance_days": 40
+        "id": "hedonic-adaptation",
+        "completed_date": "2026-08-29",
+        "nth": 3,
+        "distance_days": 86
       }
     ]
   }
