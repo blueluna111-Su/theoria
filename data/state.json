@@ -13,7 +13,7 @@
     "active": [
       "the-medium-is-the-message"
     ],
-    "day": 2,
+    "day": 3,
     "cycle_started": "2026-12-29"
   },
   "completed": [
@@ -735,13 +735,13 @@
     {
       "id": "health-belief-model",
       "completed_date": "2026-08-29",
-      "last_seen": "2026-10-05",
+      "last_seen": "2026-12-31",
       "review_due": [
         "2026-09-05",
         "2026-09-19",
         "2026-10-28"
       ],
-      "reviews_done": 2
+      "reviews_done": 3
     },
     {
       "id": "preference-falsification",
@@ -1797,18 +1797,18 @@
     "deliberate-practice",
     "the-medium-is-the-message"
   ],
-  "last_run_date": "2026-12-30",
+  "last_run_date": "2026-12-31",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "cards": [
       {
-        "id": "groupthink",
+        "id": "health-belief-model",
         "completed_date": "2026-08-29",
         "nth": 3,
-        "distance_days": 86
+        "distance_days": 87
       }
     ]
   }
