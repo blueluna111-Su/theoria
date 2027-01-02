@@ -13,7 +13,7 @@
     "active": [
       "tuckman-stages"
     ],
-    "day": 1,
+    "day": 2,
     "cycle_started": "2027-01-01"
   },
   "completed": [
@@ -1285,13 +1285,13 @@
     {
       "id": "biopsychosocial-model",
       "completed_date": "2026-10-22",
-      "last_seen": "2026-10-22",
+      "last_seen": "2027-01-02",
       "review_due": [
         "2026-10-29",
         "2026-11-12",
         "2026-12-21"
       ],
-      "reviews_done": 0
+      "reviews_done": 1
     },
     {
       "id": "social-exchange-theory",
@@ -1809,18 +1809,18 @@
     "the-medium-is-the-message",
     "tuckman-stages"
   ],
-  "last_run_date": "2027-01-01",
+  "last_run_date": "2027-01-02",
   "pool_min_unused": 12,
   "pool_replenish_batch": 9,
   "extras_start": "2026-11-07",
   "today_reviews": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "cards": [
       {
-        "id": "polyvagal-theory",
+        "id": "biopsychosocial-model",
         "completed_date": "2026-10-22",
         "nth": 1,
-        "distance_days": 71
+        "distance_days": 72
       }
     ]
   }
